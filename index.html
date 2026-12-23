@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Personal portfolio of Ihsan, a Discord bot developer and website builder." />
+  <title>Ihsan — Portfolio</title>
+  <link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32.png" />
+  <link rel="icon" type="image/png" sizes="192x192" href="assets/favicon-192.png" />
+  <link rel="apple-touch-icon" href="assets/apple-touch-icon.png" />
+  <link rel="preload" href="assets/fonts/lilita-one-latin.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+
+  <header class="site-header" id="top">
+    <nav class="nav container" aria-label="Main navigation">
+      <a href="#home" class="logo"><img src="assets/logo.webp" alt="" class="logo-img" width="40" height="40" />ihsan<span>.</span></a>
+      <button class="nav-toggle" id="navToggle" aria-label="Open menu" aria-expanded="false" aria-controls="navLinks">
+        <span></span><span></span><span></span>
+      </button>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#about">About</a></li>
+        <li><a href="#work">Work</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#contact" class="btn btn-small">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="main">
+    <section class="hero" id="home">
+      <div class="hero-bg" aria-hidden="true">
+        <span class="orb orb-1"></span>
+        <span class="orb orb-2"></span>
+        <span class="orb orb-3"></span>
+      </div>
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow reveal"><span class="pulse-dot" aria-hidden="true"></span>Product designer &amp; front-end developer</p>
+          <h1 class="reveal">Hi, I'm <span class="gradient-text">Ihsan</span>.<br />I build clean, useful digital things.</h1>
+          <p class="lead reveal">I turn ideas into fast, accessible websites and apps. I care about clear design, simple flows and details that feel good to use.</p>
+          <div class="hero-actions reveal">
+            <a href="#work" class="btn">See my work</a>
+            <a href="#contact" class="btn btn-ghost">Get in Contact</a>
+          </div>
+        </div>
+
+        <div class="hero-art reveal" aria-hidden="true">
+          <div class="art-glow"></div>
+          <div class="art-frame">
+            <img src="assets/logo.webp" alt="" width="600" height="600" />
+          </div>
+          <span class="chip chip-1">🤖 Discord Bots</span>
+          <span class="chip chip-2">☁️ Hosting</span>
+          <span class="chip chip-3">🌐 Websites</span>
+        </div>
+      </div>
+
+      <div class="container">
+        <div class="stats reveal">
+          <div class="stat"><strong data-count="5">0</strong><span>Years of experience</span></div>
+          <div class="stat"><strong data-count="85">0</strong><span>Projects shipped</span></div>
+          <div class="stat"><strong data-count="750">0</strong><span>Happy clients</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="about">
+      <div class="container about-grid">
+        <div class="reveal">
+          <p class="eyebrow">About</p>
+          <h2>I build <span class="gradient-text">bots and websites</span>.</h2>
+        </div>
+        <div class="reveal about-text">
+          <p>I have built and developed Discord bots for over five years. My bots help servers run better: moderation, music, tickets, alerts and custom tools.</p>
+          <p>I also build websites. I work on the whole process, from the first idea and design to the code, the domain and the launch.</p>
+          <p>I like clean code, fast response times and fixing the small bugs that others miss. When I am not working, I learn new web tools and test new ways to host sites.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-alt" id="work">
+      <div class="container">
+        <div class="section-head reveal">
+          <div>
+            <p class="eyebrow">Work</p>
+            <h2>Selected projects</h2>
+          </div>
+          <div class="filters" role="group" aria-label="Filter projects">
+            <button class="filter is-active" data-filter="all">All</button>
+            <button class="filter" data-filter="bots">Discord Bots</button>
+            <button class="filter" data-filter="websites">Websites</button>
+          </div>
+        </div>
+
+        <div class="projects" id="projects">
+          <article class="card reveal" data-category="bots">
+            <div class="card-thumb thumb-1" aria-hidden="true"><span>01</span></div>
+            <div class="card-body">
+              <h3>Server Guard Bot</h3>
+              <p>A moderation bot for Discord servers. It handles auto-mod, warnings, logs and ticket support with slash commands.</p>
+              <ul class="tags"><li>Discord Bot</li><li>Moderation</li></ul>
+            </div>
+          </article>
+
+          <article class="card reveal" data-category="bots">
+            <div class="card-thumb thumb-2" aria-hidden="true"><span>02</span></div>
+            <div class="card-body">
+              <h3>Pulse Music Bot</h3>
+              <p>A music bot with queues, playlists and smooth playback. It runs 24/7 and stays fast in large servers.</p>
+              <ul class="tags"><li>Discord Bot</li><li>Music</li></ul>
+            </div>
+          </article>
+
+          <article class="card reveal" data-category="websites">
+            <div class="card-thumb thumb-3" aria-hidden="true"><span>03</span></div>
+            <div class="card-body">
+              <h3>Portfolio on a Free Domain</h3>
+              <p>A fast static website on a free subdomain, with a valid HTTPS certificate and no monthly bill. The move kept the old link working.</p>
+              <ul class="tags"><li>Website</li><li>Free hosting</li></ul>
+            </div>
+          </article>
+
+          <article class="card reveal" data-category="websites">
+            <div class="card-thumb thumb-4" aria-hidden="true"><span>04</span></div>
+            <div class="card-body">
+              <h3>Small Site Setup</h3>
+              <p>A small site with clear pages and fast loading, hosted for free. It covers the domain, DNS records, HTTPS and simple updates.</p>
+              <ul class="tags"><li>Website</li><li>Domains &amp; DNS</li></ul>
+            </div>
+          </article>
+        </div>
+        <p class="empty-note" id="emptyNote" hidden>No projects in this category yet.</p>
+      </div>
+    </section>
+
+    <section class="section" id="skills">
+      <div class="container">
+        <div class="section-head reveal">
+          <div>
+            <p class="eyebrow">Skills</p>
+            <h2>What I work with</h2>
+          </div>
+        </div>
+        <div class="skills-grid">
+          <div class="skill reveal">
+            <span class="skill-num" aria-hidden="true">01</span>
+            <h3>Discord Bots</h3>
+            <ul><li>Slash commands and buttons</li><li>Moderation, music and ticket systems</li><li>Databases, APIs and webhooks</li><li>24/7 hosting and bug fixes</li></ul>
+          </div>
+          <div class="skill reveal">
+            <span class="skill-num" aria-hidden="true">02</span>
+            <h3>Websites &amp; Hosting</h3>
+            <ul><li>Fast, clean static websites</li><li>Domains, DNS and HTTPS setup</li><li>Free and low-cost hosting</li><li>Deploys, updates and fixes</li></ul>
+          </div>
+          <div class="skill reveal">
+            <span class="skill-num" aria-hidden="true">03</span>
+            <h3>Code &amp; Tools</h3>
+            <ul><li>JavaScript and TypeScript</li><li>Python and Node.js</li><li>Git and GitHub</li><li>Debugging and testing</li></ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-alt" id="contact">
+      <div class="container contact-grid">
+        <div class="reveal">
+          <p class="eyebrow">Contact</p>
+          <h2>Have a project in mind?</h2>
+          <p>Tell me what you need. I reply within one working day.</p>
+          <ul class="contact-list">
+            <li><span>Email</span><a href="mailto:ihsansafe@proton.me">ihsansafe@proton.me</a></li>
+            <li><span>Location</span>Remote, working worldwide</li>
+          </ul>
+        </div>
+
+        <form class="contact-form reveal" id="contactForm" novalidate>
+          <div class="field">
+            <label for="name">Name</label>
+            <input type="text" id="name" name="name" placeholder="Your name" autocomplete="name" required />
+            <p class="error" data-error-for="name"></p>
+          </div>
+          <div class="field">
+            <label for="email">Email</label>
+            <input type="email" id="email" name="email" placeholder="you@example.com" autocomplete="email" required />
+            <p class="error" data-error-for="email"></p>
+          </div>
+          <div class="field">
+            <label for="message">Message</label>
+            <textarea id="message" name="message" rows="5" placeholder="Tell me about your project" required></textarea>
+            <p class="error" data-error-for="message"></p>
+          </div>
+          <button type="submit" class="btn btn-block">Send message</button>
+          <p class="form-status" id="formStatus" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <a href="#home" class="logo footer-logo"><img src="assets/logo.webp" alt="" class="logo-img" width="32" height="32" />ihsan<span>.</span></a>
+      <p>© <span id="year">2026</span> Ihsan. All rights reserved.</p>
+      <a href="#top" class="back-top">Back to top ↑</a>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
